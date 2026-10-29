@@ -1,0 +1,113 @@
+(argvenv) kmfas@aurora:~/ArgusSim$ uv run python scripts/survey/run_1yr_grho_cadence_sweep.py
+warning: `VIRTUAL_ENV=/home/kmfas/argvenv` does not match the project environment path `.venv` and will be ignored; use `--active` to target the active environment instead
+Using CPython 3.12.12
+Creating virtual environment at: .venv
+      Built argus-sim @ file:///home/kmfas/ArgusSim
+      Built hpgeom==1.5.1
+      Built astroplan==0.10.1
+      Built sncosmo==2.12.1
+Installed 188 packages in 173ms
+2026-05-29 18:28:37,709 — argus_sim — INFO — <module>:51 — No configuration file found, proceeding with defaults.
+
+============================================================
+1-Year g/rho Cadence Sweep Survey Simulation
+============================================================
+  Date range: 2000-01-01 00:00:00 -> 2001-01-01 00:00:00
+  Filters: ['g', 'rho', 'g', 'rho']
+  Bright-time cutover: moon > 95% -> 1.0s exposures
+  Weather: site weather model (~68% clear)
+  Cadence levels: ['ratchet', 'hour', 'night', 'week']
+  nproc: 16
+  sim_depth: 7 (NSIDE=128)
+  Output: output_1yr_grho_cadence_sweep
+Downloading https://datacenter.iers.org/data/9/finals2000A.all
+|======================================================| 3.7M/3.7M (100.00%)         1s
+2026-05-29 18:28:46,419 — argus_sim.ring_layout — INFO — ring_pointing:163 — Ring layout: 1202 cameras, 8193 deg2 coverage.
+2026-05-29 18:29:03,115 — argus_sim.survey — INFO — run:385 — Starting nightly weather cull.
+2026-05-29 18:29:03,115 — argus_sim.survey — INFO — run:387 — Found 366 in survey plan.
+2026-05-29 18:29:03,144 — argus_sim.survey — INFO — run:392 — Keeping 245 out of 366 nights.
+2026-05-29 18:29:03,494 — argus_sim.survey — INFO — run:394 — Keeping 8388 ratchets (mask).
+2026-05-29 18:29:03,494 — argus_sim.survey — INFO — run:408 — Running 8388 / 8388 ratchets ( 100% usable).
+2026-05-29 18:29:04,074 — argus_sim.survey — INFO — run:428 — Band g: signal_tp_no_atm=0.7520, atm_tp_am1=0.7480, airglow=1.4493e-03, zodiacal=2.5087e-03
+2026-05-29 18:29:04,074 — argus_sim.survey — INFO — run:428 — Band rho: signal_tp_no_atm=0.8092, atm_tp_am1=0.8880, airglow=4.9444e-03, zodiacal=3.2146e-03
+2026-05-29 18:34:26,814 — argus_sim.survey — INFO — run:478 — Progress: 200/8388 ratchets (2.4%)
+2026-05-29 18:37:16,881 — argus_sim.survey — INFO — run:478 — Progress: 400/8388 ratchets (4.8%)
+2026-05-29 18:37:37,814 — argus_sim.survey — INFO — run:478 — Progress: 600/8388 ratchets (7.2%)
+2026-05-29 18:38:01,502 — argus_sim.survey — INFO — run:478 — Progress: 800/8388 ratchets (9.5%)
+2026-05-29 18:38:25,203 — argus_sim.survey — INFO — run:478 — Progress: 1000/8388 ratchets (11.9%)
+2026-05-29 18:38:48,659 — argus_sim.survey — INFO — run:478 — Progress: 1200/8388 ratchets (14.3%)
+2026-05-29 18:39:13,727 — argus_sim.survey — INFO — run:478 — Progress: 1400/8388 ratchets (16.7%)
+2026-05-29 18:39:37,465 — argus_sim.survey — INFO — run:478 — Progress: 1600/8388 ratchets (19.1%)
+2026-05-29 18:40:00,689 — argus_sim.survey — INFO — run:478 — Progress: 1800/8388 ratchets (21.5%)
+2026-05-29 18:40:25,039 — argus_sim.survey — INFO — run:478 — Progress: 2000/8388 ratchets (23.8%)
+2026-05-29 18:40:49,152 — argus_sim.survey — INFO — run:478 — Progress: 2200/8388 ratchets (26.2%)
+2026-05-29 18:41:12,481 — argus_sim.survey — INFO — run:478 — Progress: 2400/8388 ratchets (28.6%)
+2026-05-29 18:41:36,038 — argus_sim.survey — INFO — run:478 — Progress: 2600/8388 ratchets (31.0%)
+2026-05-29 18:42:00,203 — argus_sim.survey — INFO — run:478 — Progress: 2800/8388 ratchets (33.4%)
+2026-05-29 18:42:23,714 — argus_sim.survey — INFO — run:478 — Progress: 3000/8388 ratchets (35.8%)
+2026-05-29 18:42:47,986 — argus_sim.survey — INFO — run:478 — Progress: 3200/8388 ratchets (38.1%)
+2026-05-29 18:43:12,741 — argus_sim.survey — INFO — run:478 — Progress: 3400/8388 ratchets (40.5%)
+2026-05-29 18:43:35,894 — argus_sim.survey — INFO — run:478 — Progress: 3600/8388 ratchets (42.9%)
+2026-05-29 18:43:59,124 — argus_sim.survey — INFO — run:478 — Progress: 3800/8388 ratchets (45.3%)
+2026-05-29 18:44:23,171 — argus_sim.survey — INFO — run:478 — Progress: 4000/8388 ratchets (47.7%)
+2026-05-29 18:44:46,717 — argus_sim.survey — INFO — run:478 — Progress: 4200/8388 ratchets (50.1%)
+2026-05-29 18:45:09,856 — argus_sim.survey — INFO — run:478 — Progress: 4400/8388 ratchets (52.5%)
+2026-05-29 18:45:32,896 — argus_sim.survey — INFO — run:478 — Progress: 4600/8388 ratchets (54.8%)
+2026-05-29 18:45:56,459 — argus_sim.survey — INFO — run:478 — Progress: 4800/8388 ratchets (57.2%)
+2026-05-29 18:46:19,543 — argus_sim.survey — INFO — run:478 — Progress: 5000/8388 ratchets (59.6%)
+2026-05-29 18:46:42,633 — argus_sim.survey — INFO — run:478 — Progress: 5200/8388 ratchets (62.0%)
+2026-05-29 18:47:06,934 — argus_sim.survey — INFO — run:478 — Progress: 5400/8388 ratchets (64.4%)
+2026-05-29 18:47:29,710 — argus_sim.survey — INFO — run:478 — Progress: 5600/8388 ratchets (66.8%)
+2026-05-29 18:47:53,195 — argus_sim.survey — INFO — run:478 — Progress: 5800/8388 ratchets (69.1%)
+2026-05-29 18:48:15,943 — argus_sim.survey — INFO — run:478 — Progress: 6000/8388 ratchets (71.5%)
+2026-05-29 18:48:40,021 — argus_sim.survey — INFO — run:478 — Progress: 6200/8388 ratchets (73.9%)
+2026-05-29 18:49:04,865 — argus_sim.survey — INFO — run:478 — Progress: 6400/8388 ratchets (76.3%)
+2026-05-29 18:49:28,480 — argus_sim.survey — INFO — run:478 — Progress: 6600/8388 ratchets (78.7%)
+2026-05-29 18:49:51,488 — argus_sim.survey — INFO — run:478 — Progress: 6800/8388 ratchets (81.1%)
+2026-05-29 18:50:15,728 — argus_sim.survey — INFO — run:478 — Progress: 7000/8388 ratchets (83.5%)
+2026-05-29 18:50:39,582 — argus_sim.survey — INFO — run:478 — Progress: 7200/8388 ratchets (85.8%)
+2026-05-29 18:51:02,464 — argus_sim.survey — INFO — run:478 — Progress: 7400/8388 ratchets (88.2%)
+2026-05-29 18:51:25,361 — argus_sim.survey — INFO — run:478 — Progress: 7600/8388 ratchets (90.6%)
+2026-05-29 18:51:49,334 — argus_sim.survey — INFO — run:478 — Progress: 7800/8388 ratchets (93.0%)
+2026-05-29 18:52:12,472 — argus_sim.survey — INFO — run:478 — Progress: 8000/8388 ratchets (95.4%)
+2026-05-29 18:52:35,575 — argus_sim.survey — INFO — run:478 — Progress: 8200/8388 ratchets (97.8%)
+2026-05-29 18:52:57,363 — argus_sim.survey — INFO — run:478 — Progress: 8388/8388 ratchets (100.0%)
+
+Simulation complete!
+
+  Ratchet (15 min): 8388 windows
+
+  1-hour: 2411 windows
+
+  Nightly: 245 windows
+
+  Weekly: 53 windows
+
+Saved: output_1yr_grho_cadence_sweep/cadence_sweep_summary.csv
+
+============================================================
+Median Depth by Cadence Level
+============================================================
+  Ratchet (15 min)      g       8388 windows  median 5σ = 22.34 mag
+  Ratchet (15 min)      rho     8388 windows  median 5σ = 21.67 mag
+  1-hour                g       2411 windows  median 5σ = 22.73 mag
+  1-hour                rho     2411 windows  median 5σ = 21.71 mag
+  Nightly               g        245 windows  median 5σ = 23.43 mag
+  Nightly               rho      245 windows  median 5σ = 22.36 mag
+  Weekly                g         53 windows  median 5σ = 24.18 mag
+  Weekly                rho       53 windows  median 5σ = 23.09 mag
+Saved: output_1yr_grho_cadence_sweep/cadence_sweep_depth.png
+/home/kmfas/ArgusSim/scripts/survey/run_1yr_grho_cadence_sweep.py:299: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Saved: output_1yr_grho_cadence_sweep/depth_map_ratchet.png
+/home/kmfas/ArgusSim/scripts/survey/run_1yr_grho_cadence_sweep.py:299: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Saved: output_1yr_grho_cadence_sweep/depth_map_hour.png
+/home/kmfas/ArgusSim/scripts/survey/run_1yr_grho_cadence_sweep.py:299: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Saved: output_1yr_grho_cadence_sweep/depth_map_night.png
+/home/kmfas/ArgusSim/scripts/survey/run_1yr_grho_cadence_sweep.py:299: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.tight_layout()
+Saved: output_1yr_grho_cadence_sweep/depth_map_week.png
+
+Done!
